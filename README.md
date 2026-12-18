@@ -91,6 +91,8 @@ Indexing of this copy is disabled (`noindex`): only the main domain should appea
 
 Developed by **Pavel (Drikki)** — frontend developer (React, Next.js, Node.js, TypeScript).
 
+Author: [Pavel (Drikkii)](https://github.com/Drikkii), full-stack JS/TS developer.
+
 ---
 
 ## Русская версия (Russian version)
